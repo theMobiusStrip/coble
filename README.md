@@ -3,7 +3,7 @@
 [![ci](https://github.com/theMobiusStrip/coble/actions/workflows/ci.yml/badge.svg)](https://github.com/theMobiusStrip/coble/actions/workflows/ci.yml)
 [![evals](https://img.shields.io/badge/evals-18%2F18_scripted_%C2%B7_16%2F16_gpt--5.5-brightgreen)](./evals/RESULTS.md)
 [![node](https://img.shields.io/badge/node-%E2%89%A522-339933?logo=node.js&logoColor=white)](./package.json)
-[![license](https://img.shields.io/badge/license-MIT-blue)](./LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
 [![npm](https://img.shields.io/npm/v/@themobiusstrip/coble)](https://www.npmjs.com/package/@themobiusstrip/coble)
 
 A **local, provider-agnostic coding-agent CLI for learning agentic security** — a small, readable codebase that makes an AI agent's trust boundary explicit and auditable. Built on [LangGraph.js](https://github.com/langchain-ai/langgraphjs) and [Ink](https://github.com/vadimdemedes/ink).
@@ -185,4 +185,6 @@ Build, test, and headless/CI usage live in [DEVELOP.md](./DEVELOP.md).
 
 ## License
 
-MIT
+This version uses the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+Section 2 excludes Anthropic and the other parties it defines. Earlier
+versions released under MIT retain their original terms.

@@ -6,6 +6,10 @@ All notable changes to this project are documented here. The format is based on
 
 ## [Unreleased]
 
+### Changed
+- Changed the project license from MIT to [MITNC-1.0](LICENSE). Earlier
+  MIT releases retain their original terms.
+
 ### Added
 - **`coble policy install|status|uninstall [--project]`** — human-only command that writes a rendered
   agent-security policy block into `AGENTS.md` (user-level `~/.coble/AGENTS.md` by default, `--project`
